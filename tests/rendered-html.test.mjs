@@ -54,7 +54,7 @@ test("includes the ABB Robotics AI engineering experience and complete skill cat
   assert.match(data, /company: "ABB Robotics, Västerås, Sweden"/);
   assert.match(data, /period: "2026 — Now"/);
   assert.match(data, /label: "AI\/ML & Automation"/);
-  assert.match(data, /label: "Version Control"/);
+  assert.match(data, /label: "Data & Tooling"/);
   assert.match(data, /label: "Business Systems & Analytics"/);
   assert.match(data, /Custom AI Agents/);
   assert.match(data, /Snowflake/);
@@ -62,16 +62,22 @@ test("includes the ABB Robotics AI engineering experience and complete skill cat
   assert.doesNotMatch(data, /automating the CPQ/);
 });
 
-test("keeps the skills section to eight cards by grouping business systems", async () => {
-  const data = await readFile(new URL("../app/portfolio-data.ts", import.meta.url), "utf8");
+test("keeps the skills section to six aligned cards", async () => {
+  const [data, css] = await Promise.all([
+    readFile(new URL("../app/portfolio-data.ts", import.meta.url), "utf8"),
+    readFile(new URL("../app/globals.css", import.meta.url), "utf8"),
+  ]);
   const skillsBlock = data.slice(data.indexOf("export const skills"), data.indexOf("export const experience"));
   const labels = [...skillsBlock.matchAll(/label: "([^"]+)"/g)].map((match) => match[1]);
 
-  assert.equal(labels.length, 8);
+  assert.equal(labels.length, 6);
+  assert.match(skillsBlock, /label: "Data & Tooling"/);
+  assert.match(skillsBlock, /label: "Product & Delivery"/);
   assert.match(skillsBlock, /label: "Business Systems & Analytics"/);
   assert.match(skillsBlock, /Microsoft Dynamics AX/);
   assert.match(skillsBlock, /Salesforce/);
   assert.match(skillsBlock, /IBM Cognos Business Intelligence/);
+  assert.match(css, /\.skill-card \{ min-height: 124px;/);
 });
 
 test("links the operations CRM project to its live dashboard", async () => {

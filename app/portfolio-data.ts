@@ -60,10 +60,8 @@ export const skills = [
   { label: "Frontend", value: "HTML, CSS, JavaScript, React, Vue, TypeScript, Material UI, Tailwind CSS" },
   { label: "Backend", value: "Node.js, Express, C#, ASP.NET" },
   { label: "AI/ML & Automation", value: "LLM integration, Custom AI Agents, Python, Spider, Anaconda" },
-  { label: "Database", value: "MySQL, SQL Server, MongoDB, Azure Cosmos DB, Snowflake" },
-  { label: "Version Control", value: "Git, GitHub, GitLab" },
-  { label: "UI/UX", value: "Figma" },
-  { label: "Agile Methodology", value: "Scrum, Jira, Sprint, Kanban, Linear" },
+  { label: "Data & Tooling", value: "Database: MySQL, SQL Server, MongoDB, Azure Cosmos DB, Snowflake · Version Control: Git, GitHub, GitLab" },
+  { label: "Product & Delivery", value: "UI/UX: Figma · Agile Methodology: Scrum, Jira, Sprint, Kanban, Linear" },
   { label: "Business Systems & Analytics", value: "ERP & CPQ: Microsoft Dynamics AX, SAP, SAP S/4HANA (CPQ), CQP, ORCA · CRM: Microsoft Dynamics 365, Salesforce · BI: IBM Cognos Business Intelligence" },
 ] as const;
 
