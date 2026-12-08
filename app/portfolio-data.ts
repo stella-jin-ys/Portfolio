@@ -57,13 +57,31 @@ export const pageContent = {
 export const techStack = pageContent.techStack;
 
 export const skills = [
-  { label: "Frontend", value: "React, Vue, Nuxt, TypeScript, Tailwind, Material UI" },
-  { label: "Backend", value: "Node.js, Express, C#, ASP.NET Core, .NET 9" },
-  { label: "AI / ML", value: "LLM integration, Azure OpenAI, OpenRouter, Python" },
-  { label: "Data", value: "MongoDB, MySQL, SQL Server, Azure Cosmos DB" },
+  { label: "Frontend", value: "HTML, CSS, JavaScript, React, Vue, TypeScript, Material UI, Tailwind CSS" },
+  { label: "Backend", value: "Node.js, Express, C#, ASP.NET" },
+  { label: "AI/ML & Automation", value: "LLM integration, Custom AI Agents, Python, Spider, Anaconda" },
+  { label: "Database", value: "MySQL, SQL Server, MongoDB, Azure Cosmos DB, Snowflake" },
+  { label: "Version Control", value: "Git, GitHub, GitLab" },
+  { label: "UI/UX", value: "Figma" },
+  { label: "Agile Methodology", value: "Scrum, Jira, Sprint, Kanban, Linear" },
+  { label: "ERP & CPQ", value: "Microsoft Dynamics AX, SAP, SAP S/4HANA (CPQ), CQP, ORCA" },
+  { label: "CRM", value: "Microsoft Dynamics 365, Salesforce" },
+  { label: "BI and Analytics", value: "IBM Cognos Business Intelligence" },
 ] as const;
 
 export const experience = [
+  {
+    role: "AI engineer- Commercial Excellence intern",
+    company: "ABB Robotics, Västerås, Sweden",
+    period: "2026 — Now",
+    details: [
+      "Identify AI solutions to standardize and automate processes within the harmonization workflow project.",
+      "Collaborate closely with business process owners to explore and evaluate opportunities for process standardization and operational optimization.",
+      "Design solution architecture and develop Proofs of Concept (PoCs) in Snowflake utilizing AI agents to structure and streamline the Request for Quote (RFQ) process.",
+      "Design the data fields and schema to structure unstructured data and prepare for automating the CPQ (Configure, Price, Quote) process.",
+      "Explore and identify high-impact optimization opportunities across commercial operations to scale efficiency through targeted AI utilization.",
+    ],
+  },
   { role: "Full-stack Developer Intern", company: "Findex, Göteborg, Sweden", period: "2025 — 2026" },
   { role: "AI Developer Intern", company: "Kodexe, Malmö, Sweden", period: "2025 - 2025" },
   { role: "Frontend Developer Consultant", company: "European Spallation Source, Lund, Sweden", period: "2022 — 2023" },

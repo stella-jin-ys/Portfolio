@@ -47,6 +47,22 @@ test("renders about, project, and contact content from Stella's approved profile
   assert.match(html, /href="mailto:stella\.jin123@gmail\.com"/);
 });
 
+test("includes the ABB Robotics AI engineering experience and complete skill categories", async () => {
+  const data = await readFile(new URL("../app/portfolio-data.ts", import.meta.url), "utf8");
+
+  assert.match(data, /role: "AI engineer- Commercial Excellence intern"/);
+  assert.match(data, /company: "ABB Robotics, Västerås, Sweden"/);
+  assert.match(data, /period: "2026 — Now"/);
+  assert.match(data, /label: "AI\/ML & Automation"/);
+  assert.match(data, /label: "Version Control"/);
+  assert.match(data, /label: "ERP & CPQ"/);
+  assert.match(data, /label: "BI and Analytics"/);
+  assert.match(data, /Custom AI Agents/);
+  assert.match(data, /Snowflake/);
+  assert.match(data, /Identify AI solutions to standardize and automate processes/);
+  assert.match(data, /automating the CPQ/);
+});
+
 test("links the operations CRM project to its live dashboard", async () => {
   const data = await readFile(new URL("../app/portfolio-data.ts", import.meta.url), "utf8");
 

@@ -39,7 +39,7 @@ export default function Home() {
           </div>
         </ScrollFloatBlock>
         <ScrollFloatBlock className="experience-list">
-          {experience.map((item) => <article key={item.role}><div><h3>{item.role}</h3><p>{item.company}</p></div><span>{item.period}</span></article>)}
+          {experience.map((item) => <article key={item.role}><div><h3>{item.role}</h3><p>{item.company}</p>{"details" in item && <ul>{item.details.map((detail) => <li key={detail}>{detail}</li>)}</ul>}</div><span>{item.period}</span></article>)}
         </ScrollFloatBlock>
       </section>
 
